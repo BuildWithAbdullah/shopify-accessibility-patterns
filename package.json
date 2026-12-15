@@ -13,7 +13,8 @@
     "verify": "node tools/verify.mjs",
     "count": "node tools/count-tests.mjs",
     "catalogue": "node tools/gen-catalogue.mjs",
-    "check": "npm test && npm run verify && npm run count"
+    "check": "npm test && npm run verify && npm run count",
+    "demo": "node tools/demo.mjs"
   },
   "keywords": [
     "shopify",

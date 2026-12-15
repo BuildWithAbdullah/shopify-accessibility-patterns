@@ -1,4 +1,24 @@
+<p align="center">
+  <img src=".github/assets/banner.png" alt="Shopify Accessibility Patterns: theme level fixes for Online Store 2.0" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/BuildWithAbdullah/shopify-accessibility-patterns/actions/workflows/ci.yml"><img src="https://github.com/BuildWithAbdullah/shopify-accessibility-patterns/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c6f24e?labelColor=0b0e11" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/node-%3E%3D20-c6f24e?labelColor=0b0e11" alt="Node 20 or newer">
+  <a href="https://webwrightlabs.com"><img src="https://img.shields.io/badge/by-Webwright%20Labs-c6f24e?labelColor=0b0e11" alt="Built at Webwright Labs"></a>
+</p>
+
 # Shopify Accessibility Patterns
+
+**What it is.** Theme level Liquid, CSS and JavaScript fixes for the accessibility failures that recur on Shopify Online Store 2.0, as failing and corrected pairs.<br>
+**Who it is for.** Shopify developers, theme builders and store owners fixing accessibility at the source, not with an overlay.<br>
+**Try it.** `npm run demo`
+
+<p align="center">
+  <img src=".github/assets/demo.png" alt="Terminal output of npm run demo: every theme pattern, with findings on the failing markup and none on the corrected markup." width="100%">
+</p>
+
 
 Theme-level Liquid, CSS and JavaScript for the accessibility problems that recur
 on Shopify Online Store 2.0 themes, plus the reasoning for the ones that are not
